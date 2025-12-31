@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Funngro | Gen Z Freelancing</title>
+    <meta name="description" content="Funngro: The #1 app for Teen Freelancers. Earn money online, find internships, and get real gigs. Companies hire Gen Z talent here.">
+    
+    <style>
+        /* --- GEN Z DESIGN SYSTEM --- */
+        :root {
+            --bg-color: #050505;
+            --card-bg: #1A1A1A;
+            --neon-green: #CCFF00; /* The signature Gen Z Lime */
+            --neon-purple: #9D00FF;
+            --text-main: #FFFFFF;
+            --text-muted: #888888;
+            --glass: rgba(255, 255, 255, 0.05);
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+        
+        body { background-color: var(--bg-color); color: var(--text-main); overflow-x: hidden; }
+
+        /* --- NAVIGATION --- */
+        nav {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 20px 24px; backdrop-filter: blur(10px);
+            position: sticky; top: 0; z-index: 100; border-bottom: 1px solid #333;
+        }
+        .logo { font-size: 24px; font-weight: 900; letter-spacing: -1px; }
+        .logo span { color: var(--neon-green); }
+        
+        .toggle-btn {
+            background: var(--card-bg); border: 1px solid #333; color: white;
+            padding: 8px 16px; border-radius: 50px; cursor: pointer; font-size: 14px; font-weight: 600;
+            transition: 0.3s;
+        }
+        .toggle-btn:hover { border-color: var(--neon-green); color: var(--neon-green); }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            text-align: center; padding: 80px 20px;
+            background: radial-gradient(circle at 50% 50%, #1a1a1a 0%, #050505 70%);
+        }
+        h1 {
+            font-size: 3.5rem; line-height: 1.1; font-weight: 800; margin-bottom: 20px;
+            background: linear-gradient(90deg, #fff, #888); -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+        }
+        .highlight { color: var(--neon-green); -webkit-text-fill-color: var(--neon-green); }
+        
+        p.subtitle { font-size: 1.2rem; color: var(--text-muted); max-width: 600px; margin: 0 auto 40px auto; }
+
+        /* --- BUTTONS --- */
+        .cta-btn {
+            background-color: var(--neon-green); color: black;
+            padding: 16px 32px; border-radius: 50px; font-weight: 700; text-decoration: none;
+            display: inline-block; font-size: 18px; transition: transform 0.2s;
+            box-shadow: 0 0 20px rgba(204, 255, 0, 0.3); border: none; cursor: pointer;
+        }
+        .cta-btn:hover { transform: scale(1.05); box-shadow: 0 0 30px rgba(204, 255, 0, 0.5); }
+
+        /* --- BENTO GRID LAYOUT --- */
+        .grid-container {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px; max-width: 1200px; margin: 50px auto; padding: 20px;
+        }
+        .card {
+            background: var(--card-bg); padding: 30px; border-radius: 24px;
+            border: 1px solid #333; transition: 0.3s;
+        }
+        .card:hover { border-color: var(--neon-green); transform: translateY(-5px); }
+        .card h3 { font-size: 1.5rem; margin-bottom: 10px; }
+        .card p { color: var(--text-muted); line-height: 1.6; }
+        .emoji-icon { font-size: 40px; margin-bottom: 15px; display: block; }
+
+        /* --- SEO CONTENT BLOCK --- */
+        .seo-section {
+            background: #111; padding: 40px; text-align: center;
+            border-top: 1px solid #333; margin-top: 50px;
+        }
+        .seo-text { color: #444; font-size: 0.9rem; max-width: 800px; margin: 0 auto; }
+
+        /* --- MOBILE TWEAKS --- */
+        @media (max-width: 768px) {
+            h1 { font-size: 2.5rem; }
+            .grid-container { grid-template-columns: 1fr; }
+        }
+
+        /* --- PAGE SWITCHING --- */
+        .hidden { display: none; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Funngro<span>.</span></div>
+        <button class="toggle-btn" onclick="switchPage()">Switch Mode ⇄</button>
+    </nav>
+
+    <div id="teen-page">
+        <section class="hero">
+            <div style="margin-bottom: 20px; display: inline-block; padding: 5px 15px; border: 1px solid #333; border-radius: 20px; font-size: 0.9rem; color: #888;">
+                🚀 For Teens Only
+            </div>
+            <h1>Stop Scrolling.<br><span class="highlight">Start Earning.</span></h1>
+            <p class="subtitle">Join 50 Lakh+ teens. Get real freelance gigs, internships, and make your own money. No experience needed.</p>
+            <button class="cta-btn">Start Earning 💸</button>
+        </section>
+
+        <section class="grid-container">
+            <div class="card">
+                <span class="emoji-icon">⚡</span>
+                <h3>Real Gigs</h3>
+                <p>Work with 4000+ companies on video editing, social media, and design.</p>
+            </div>
+            <div class="card">
+                <span class="emoji-icon">🤑</span>
+                <h3>Instant Pay</h3>
+                <p>Complete the task, get approved, and see the money in your wallet.</p>
+            </div>
+            <div class="card">
+                <span class="emoji-icon">🔥</span>
+                <h3>Build Skills</h3>
+                <p>Don't just earn. Learn SEO, Marketing, and Coding while you work.</p>
+            </div>
+        </section>
+
+        <section class="seo-section">
+            <p class="seo-text">
+                Looking for <strong>online jobs for students</strong>? Funngro is the best app for <strong>teen freelancing</strong> in India. 
+                Whether you want <strong>internships for students</strong> or part-time work from home, we connect you with top brands.
+            </p>
+        </section>
+    </div>
+
+    <div id="company-page" class="hidden">
+        <section class="hero" style="background: radial-gradient(circle at 50% 50%, #1a1a1a 0%, #0a0510 70%);">
+            <div style="margin-bottom: 20px; display: inline-block; padding: 5px 15px; border: 1px solid #333; border-radius: 20px; font-size: 0.9rem; color: #888;">
+                💼 For Companies
+            </div>
+            <h1>Hire India's<br><span style="color:var(--neon-purple); -webkit-text-fill-color:var(--neon-purple);">Smartest Gen Z.</span></h1>
+            <p class="subtitle">Outsource micro-tasks, research, and content creation to ambitious teens. Fast, affordable, and fresh.</p>
+            <button class="cta-btn" style="background-color: var(--neon-purple); color: white;">Post a Project 🚀</button>
+        </section>
+
+        <section class="grid-container">
+            <div class="card">
+                <span class="emoji-icon">📉</span>
+                <h3>Cost Effective</h3>
+                <p>Save budget on smaller tasks. Let smart teens handle your research and data entry.</p>
+            </div>
+            <div class="card">
+                <span class="emoji-icon">🧠</span>
+                <h3>Fresh Ideas</h3>
+                <p>Get marketing ideas from the generation that actually understands social media.</p>
+            </div>
+            <div class="card">
+                <span class="emoji-icon">🤝</span>
+                <h3>Trusted Talent</h3>
+                <p>Over 4000+ companies trust Funngro for quick turnarounds and quality work.</p>
+            </div>
+        </section>
+
+        <section class="seo-section">
+            <p class="seo-text">
+                Need to <strong>hire freelancers</strong>? Connect with <strong>student talent</strong> for social media marketing and micro-projects. 
+                Funngro helps you <strong>outsource work</strong> to the next generation of professionals.
+            </p>
+        </section>
+    </div>
+
+    <script>
+        function switchPage() {
+            const teenPage = document.getElementById('teen-page');
+            const companyPage = document.getElementById('company-page');
+            
+            if (teenPage.classList.contains('hidden')) {
+                teenPage.classList.remove('hidden');
+                companyPage.classList.add('hidden');
+            } else {
+                teenPage.classList.add('hidden');
+                companyPage.classList.remove('hidden');
+            }
+        }
+    </script>
+</body>
+</html>
